@@ -1,0 +1,7 @@
+# Ignore compiled classes
+out/
+*.class
+
+# Ignore IntelliJ IDEA workspace files
+.idea/
+*.iml
